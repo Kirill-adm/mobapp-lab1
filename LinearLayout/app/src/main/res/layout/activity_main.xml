@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/textStudent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Попов Кирилл ПИз-241"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/textPoemRu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Если вдруг с жизнью разорвётся моя нить&#10;Прости мне всё, что я себе не мог простить&#10;И пусть простят меня все, кто не собирался&#10;А я прощу всех, кому клялся отомстить"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/textPoemEn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/poem_en"
+        android:textSize="16sp" />
+
+</LinearLayout>
